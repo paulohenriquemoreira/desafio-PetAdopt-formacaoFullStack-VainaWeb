@@ -1,0 +1,94 @@
+//Reset simples
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+//Variaveis de cor
+
+$fontColor-orange:#F97415;
+$fontColor-black:#000000;
+$fontColor-gray:#797979;
+$background-orange:#F59F0A;
+$background-darkOrange:#F97415;
+$background-blue:#2C2E96;
+$background-darkBlue:#1F2937;
+$color-white:#FFFFFF;
+
+//Tipografia
+
+$font-title: 'Inter', sans-serif;
+$font-title-weight: 700;
+
+$font-description: 'Inter', sans-serif;
+$font-description-weight: 400;
+
+
+//Mobile First
+
+header{
+    background-color: $background-darkBlue;
+    height: 10vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding:  3rem 2rem;
+
+    .btnAdote{
+        border: none;
+        border-radius: 0.8rem;
+        padding: 0.8rem 1rem;
+        background-color: $background-darkOrange;
+        color: $color-white;
+        font-family: $font-title;
+        font-weight: $font-title-weight;
+        font-size: 1rem;
+
+    }
+}
+
+
+.banner{
+    height: 50vh;
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    article{
+        width: 100%;
+        height: 45vh;
+
+        .fotoAnimal{
+            width: 100%;
+            border-radius: 1rem;
+        }
+
+        .titulo-foto{
+            font-family: $font-title;
+            font-weight: $font-title-weight;
+            color: $fontColor-orange;
+            margin: 1rem 0 1rem 0.5rem;
+        }
+
+        .descricao-foto{
+            font-family: $font-description;
+            font-weight: $font-description-weight;
+            color: $fontColor-black;
+            font-size: 0.88rem;
+        }
+
+    }
+}
+
+.fotos-perfil{
+    height: 50vh;
+    padding: 1rem;
+    background-color: $background-blue;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    
+}
