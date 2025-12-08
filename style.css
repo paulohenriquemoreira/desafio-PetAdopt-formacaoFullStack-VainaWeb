@@ -91,11 +91,15 @@ header .btnAdote:hover {
   text-align: center;
   font-size: 2.5rem;
 }
+.formulario .textFormulario {
+  display: none;
+}
 .formulario .formularioDescricao {
   display: flex;
   flex-direction: column;
+  margin: 0 auto;
   border: none;
-  width: 100%;
+  width: 95%;
 }
 .formulario .formularioDescricao label, .formulario .formularioDescricao h3 {
   font-size: 1.5rem;
@@ -153,6 +157,9 @@ footer .imgFooter {
 footer .imgFooter .imgSociais {
   margin: 0 0.5rem;
 }
+footer .textoMissao {
+  display: none;
+}
 footer .footerDivider {
   width: 100%;
   border: none;
@@ -165,4 +172,118 @@ footer .textoFooter {
   font-weight: 400;
   font-size: 0.7rem;
   text-align: center;
+}
+
+@media (min-width: 901px) {
+  header {
+    padding: 3rem 1rem;
+  }
+  .banner {
+    height: 65vh;
+    padding: 1rem;
+    margin-top: 1rem;
+  }
+  .banner article {
+    height: 70vh;
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+  }
+  .banner article .fotoAnimal {
+    width: 50%;
+  }
+  .banner article .infoPet {
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+    padding: 0 1.9rem;
+  }
+  .banner article .descricaoFoto {
+    font-size: 1.05rem;
+  }
+  .fotosPerfil {
+    height: 30vh;
+    background-color: #FFFFFF;
+  }
+  .fotosPerfil .fotos {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    margin: 0 auto;
+    padding: 0;
+    width: 60%;
+  }
+  .fotosPerfil .imgPerfil {
+    width: 5.5rem;
+    height: 5.5rem;
+  }
+  .formulario {
+    background-color: #F59F0A;
+    padding: 1.5rem 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 180vh;
+  }
+  .formulario .tituloFormulario {
+    text-align: center;
+    font-size: 2.5rem;
+  }
+  .formulario .textFormulario {
+    display: flex;
+    text-align: center;
+    font-family: "Inter", sans-serif;
+    font-weight: 400;
+    font-size: 1.6rem;
+    color: #FFFFFF;
+    margin: 2rem 0;
+  }
+  .formulario .formularioDescricao {
+    width: 40%;
+  }
+  .formulario .formularioDescricao label, .formulario .formularioDescricao h3 {
+    font-size: 1.3rem;
+  }
+  .formulario .formularioDescricao input {
+    border: none;
+    border-radius: 0.4rem;
+    padding: 0.5rem;
+    margin: 0.3rem 0 1.3rem 0;
+  }
+  .btnJornada {
+    width: 85%;
+    border: none;
+    border-radius: 0.6rem;
+  }
+  footer {
+    background-color: #1F2937;
+    height: 40vh;
+  }
+  footer .imgFooter {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+  }
+  footer .imgFooter .imgSociais {
+    margin: 0 0.5rem;
+  }
+  footer .textoMissao {
+    display: flex;
+    padding: 0 2rem;
+    width: 50%;
+  }
+  footer .footerDivider {
+    width: 100%;
+    border: none;
+    border-top: 1px solid #FFFFFF;
+    margin: 0.5rem 0;
+  }
+  footer .textoFooter {
+    color: #9CA3AF;
+    font-family: "Inter", sans-serif;
+    font-weight: 400;
+    font-size: 0.7rem;
+    text-align: center;
+  }
 }/*# sourceMappingURL=style.css.map */
