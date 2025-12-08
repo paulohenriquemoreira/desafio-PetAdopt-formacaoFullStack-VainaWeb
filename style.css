@@ -158,7 +158,7 @@ header .btnAdote:hover {
 
 footer {
   background-color: #1F2937;
-  height: 20vh;
+  height: 22vh;
 }
 footer .imgFooter {
   display: flex;
@@ -200,14 +200,14 @@ footer .textoFooter {
 
 @media (min-width: 901px) {
   header {
-    padding: 2rem 1rem;
-    height: 10vh;
+    padding: 2.3rem 1.5rem;
+    height: 15vh;
   }
   header .logoPetAdopt {
-    width: 8%;
+    width: 7%;
   }
   .banner {
-    height: 65vh;
+    height: 70vh;
     padding: 1rem;
     margin-top: 1rem;
   }
@@ -216,6 +216,7 @@ footer .textoFooter {
     display: flex;
     flex-direction: row-reverse;
     align-items: center;
+    padding: 1rem 0;
   }
   .banner article .fotoAnimal {
     width: 50%;
@@ -227,7 +228,7 @@ footer .textoFooter {
     padding: 0 1.9rem;
   }
   .banner article .descricaoFoto {
-    font-size: 1.05rem;
+    font-size: 1.75rem;
   }
   .fotosPerfil {
     height: 30vh;
@@ -238,20 +239,20 @@ footer .textoFooter {
     justify-content: space-evenly;
     align-items: center;
     margin: 0 auto;
-    padding: 0;
+    padding: 1rem 0;
     width: 60%;
   }
   .fotosPerfil .imgPerfil {
-    width: 5.5rem;
-    height: 5.5rem;
+    width: 8rem;
+    height: 8rem;
   }
   .formulario {
     background-color: #F59F0A;
-    padding: 1.5rem 2rem;
+    padding: 1.5rem 18rem;
     display: flex;
     flex-direction: column;
     align-items: center;
-    height: 165vh;
+    height: 105vh;
   }
   .formulario .tituloFormulario {
     text-align: center;
@@ -278,6 +279,9 @@ footer .textoFooter {
     padding: 0.5rem;
     margin: 0.3rem 0 1rem 0;
   }
+  .animalEscolhido {
+    width: 55%;
+  }
   .btnJornada {
     width: 85%;
     border: none;
@@ -291,7 +295,7 @@ footer .textoFooter {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 1rem;
+    padding: 1rem 2rem;
   }
   footer .imgFooter .logoPetAdoptFooter {
     width: 6%;
@@ -304,18 +308,20 @@ footer .textoFooter {
     display: flex;
     padding: 0 2rem;
     width: 50%;
+    margin-top: 0 !important;
   }
   .footerDivider {
     width: 100%;
     border: none;
     border-top: 1px solid #FFFFFF;
-    margin: 0.5rem 0;
+    margin: 1rem 0;
   }
   .textoFooter {
     color: #9CA3AF;
     font-family: "Inter", sans-serif;
     font-weight: 400;
-    font-size: 0.7rem;
+    font-size: 1rem !important;
     text-align: center;
+    margin-top: 1rem;
   }
 }/*# sourceMappingURL=style.css.map */

@@ -212,7 +212,7 @@ header{
 
 footer{
     background-color: $background-darkBlue;
-    height: 20vh;
+    height: 22vh;
 
     .imgFooter{
         display: flex;
@@ -274,16 +274,16 @@ footer{
  
 @media (min-width: 901px) {
     header{
-        padding:  2rem 1rem;
-        height: 10vh;
+        padding:  2.3rem 1.5rem;
+        height: 15vh;
 
         .logoPetAdopt{
-            width: 8%;
+            width: 7%;
         }
     }
     
     .banner{
-        height: 65vh;
+        height: 70vh;
         padding: 1rem;
         margin-top: 1rem;
 
@@ -293,6 +293,7 @@ footer{
             display: flex;
             flex-direction: row-reverse;
             align-items: center;
+            padding: 1rem 0;
 
             .fotoAnimal{
                 width: 50%;
@@ -306,7 +307,7 @@ footer{
             }
 
             .descricaoFoto{
-                font-size: 1.05rem;
+                font-size: 1.75rem;
             }
 
 
@@ -324,24 +325,24 @@ footer{
                 justify-content: space-evenly;
                 align-items: center;
                 margin: 0 auto;
-                padding: 0;
+                padding: 1rem 0;
                 width: 60%;
             }
 
             .imgPerfil{
-                width: 5.5rem;
-                height: 5.5rem;
+                width: 8rem;
+                height: 8rem;
                 
             }
     }
 
     .formulario{
         background-color: $background-orange;
-        padding: 1.5rem 2rem;
+        padding: 1.5rem 18rem;
         display: flex;
         flex-direction: column;
         align-items: center;
-        height: 165vh;
+        height: 105vh;
 
         
             .tituloFormulario{
@@ -380,6 +381,10 @@ footer{
 
     }
 
+    .animalEscolhido{
+        width: 55%;
+    }
+
     .btnJornada {
         width: 85%;
         border: none;
@@ -397,7 +402,7 @@ footer{
                 display: flex;
                 justify-content: space-between;
                 align-items: center;
-                padding: 1rem;
+                padding: 1rem 2rem;
 
                 .logoPetAdoptFooter{
                     width: 6%;
@@ -410,9 +415,10 @@ footer{
             }
 
             .textoMissao{
-            display: flex;
-            padding: 0 2rem;
-            width: 50%;
+                display: flex;
+                padding: 0 2rem;
+                width: 50%;
+                margin-top: 0 !important;
             }
         }
         
@@ -421,15 +427,16 @@ footer{
         width: 100%;
         border: none;
         border-top: 1px solid $color-white; // branco translúcido bem elegante
-        margin: 0.5rem 0;
+        margin: 1rem 0;
     }
 
     .textoFooter{
         color: $fontColor-gray;
         font-family: $font-description;
         font-weight: $font-description-weight;
-        font-size: 0.7rem;
+        font-size: 1rem !important;
         text-align: center;
+        margin-top: 1rem;
         
     }
 }
