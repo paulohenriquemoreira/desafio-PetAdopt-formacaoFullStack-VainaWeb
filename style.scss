@@ -9,9 +9,10 @@
 
 $fontColor-orange:#F97415;
 $fontColor-black:#000000;
-$fontColor-gray:#797979;
+$fontColor-gray:#9CA3AF;
 $background-orange:#F59F0A;
 $background-darkOrange:#F97415;
+$background-darkOrangeHover: #ac0e03;
 $background-blue:#2C2E96;
 $background-darkBlue:#1F2937;
 $color-white:#FFFFFF;
@@ -44,6 +45,11 @@ header{
         font-family: $font-title;
         font-weight: $font-title-weight;
         font-size: 1rem;
+        cursor: pointer;
+
+            &:hover {           
+                background-color: $background-darkOrangeHover;
+            }
 
     }
 }
@@ -110,16 +116,109 @@ header{
     padding: 1rem;
     display: flex;
     flex-direction: column;
-    align-items:center;
+    align-items: flex-start;
+    height: 95vh;
 
-    .tituloFormulario{
+    
+        .tituloFormulario{
             font-family: $font-title;
             font-weight: $font-title-weight;
             color: $color-white;
             text-align: center;
             font-size: 2.5rem;
-            
+                
+        }
+
+    .formularioDescricao{
+
+        display: flex;
+        flex-direction: column;
+        border: none;
+        width: 100%;
+
+
+        label,h3{
+            font-size: 1.5rem;
+            font-family: $font-title;
+            font-weight: $font-title-weight;
+            color: $color-white;
+        }
+
+        input{
+            border: none;
+            border-radius: 0.4rem;
+            padding: 0.5rem;
+            margin: 0.3rem 0 1rem 0;
+        }
+
     }
 
+
+}
+
+.animalEscolhido{
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin: 1rem 0 2.5rem 0;
+    width: 70%;
+
+    .cachorro, .gato{
+        margin: 0 1rem;
+        width: 1rem;
+        height: 1rem;
+    }
+}
+
+.btnJornada {
+    width: 50%;
+    border: none;
+    border-radius: 0.8rem;
+    padding: 0.8rem 1rem;
+    background-color: $background-darkOrange;
+    color: $color-white;
+    font-family: $font-title;
+    font-weight: $font-title-weight;
+    font-size: 1rem;
+    margin: 1rem auto;
+    cursor: pointer;
+
+    &:hover {           
+        background-color: $background-darkOrangeHover;
+    }
+}
+
+
+
+footer{
+    background-color: $background-darkBlue;
+    height: 24vh;
+
+    .imgFooter{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 1rem;
+
+        .imgSociais{
+            margin: 0 0.5rem;
+        }
+    }
+
+    .footerDivider{
+        width: 100%;
+        border: none;
+        border-top: 1px solid $color-white; // branco translúcido bem elegante
+        margin: 0.5rem 0;
+    }
+
+    .textoFooter{
+        color: $fontColor-gray;
+        font-family: $font-description;
+        font-weight: $font-description-weight;
+        font-size: 0.7rem;
+        text-align: center;
+        
+    }
 }
 

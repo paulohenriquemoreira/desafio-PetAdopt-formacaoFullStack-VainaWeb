@@ -35,25 +35,37 @@
         <section class="formulario">
             <h2 class="tituloFormulario">Pronto para transformar uma vida?</h2>
             <form class="formularioDescricao">
-                <fieldset>
                     <label for="name">Nome:</label>
                     <input type="text" name="name" id="name" required placeholder="Escreva seu nome">
                     <label for="telefone">Telefone:</label>
                     <input type="number" name="telefone" id="telefone" required placeholder="(xx) xxxxx-xxxx">
                     <label for="email">E-mail:</label>
                     <input type="email" name="email" id="email"required placeholder="seuemail@exemplo.com">
-                    <h2>Animal escolhido:</h2>
-                    <input type="radio" name="cachorro" id="cachorro">
-                    <label for="cachorro">Cachorro</label>
-                    <input type="radio" name="gato" id="gato">
-                    <label for="gato">Gato</label>
+                    <h3>Animal escolhido:</h3>
+                    <div class="animalEscolhido">
+                        <input type="radio" name="cachorro" id="cachorro" value="cachorro" class="cachorro">
+                        <label for="cachorro">Cachorro</label>
+                        <input type="radio" name="gato" id="gato" value="gato" class="gato">
+                        <label for="gato">Gato</label>
+                    </div>
                     <label for="nomeAnimal">Nome do Animal:</label>
                     <input type="text" name="nomeAminal" id="nomeAnimal" required placeholder="Escreva o nome do animal que você quer adotar">
-                    <button type="submit">Comece Sua Jornada</button>
-                </fieldset>
+                    <button type="submit" class="btnJornada">Comece Sua Jornada</button>
             </form>
         </section>
+        
     </main>
+    <footer>
+        <section class="imgFooter">
+            <img src="./Assets/Logopetadopt.png" alt="Logo PetAdopt">
+            <div class="redesSociais">
+                <img src="./Assets/logo-face.png" alt="Logo Facebook" class="imgSociais">
+                <img src="./Assets/logo-instagram.png" alt="Logo Instagram"  class="imgSociais">
+            </div>
+        </section>        
+        <hr class="footerDivider">
+        <p class="textoFooter">© 2025 PetAdopt. Desenvolvido com ❤️ para ajudar nossos amigos peludinhos.</p>
+    </footer>
 
 
 
