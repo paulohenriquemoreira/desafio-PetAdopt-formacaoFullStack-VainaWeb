@@ -19,19 +19,39 @@
             <article>
                 <img id="fotoGrande" src="./Assets/scooby.png" alt="Foto do pet para adoção" class="fotoAnimal">
                 <div class="infoPet">
-                    <h1 id="nomeDoPet" class="titulo-foto">Scooby</h1>
-                    <p id="descricao" class="descricao-foto">Scooby é um cão leal e protetor. Ama crianças e é muito obediente. Precisa de espaço para correr e brincar. Ideal para famílias ativas.</p>
+                    <h1 id="nomeDoPet" class="tituloFoto">Scooby</h1>
+                    <p id="descricao" class="descricaoFoto">Scooby é um cão leal e protetor. Ama crianças e é muito obediente. Precisa de espaço para correr e brincar. Ideal para famílias ativas.</p>
                 </div>
             </article>
         </section>
-        <section class="fotos-perfil">
+        <section class="fotosPerfil">
             <section class="fotos">
-                <img src="./Assets/scooby-perfil.png" alt="Foto do Scooby" class="img-perfil">
-                <img src="./Assets/pantera-perfil.png" alt="Foto do Paantera"  class="img-perfil">
-                <img src="./Assets/thor-perfil.png" alt="Foto do Thor"  class="img-perfil">
-                <img src="./Assets/garfield-perfil.png" alt="Foto do Garfield"  class="img-perfil">
+                <img src="./Assets/scooby-perfil.png" alt="Foto do Scooby" class="imgPerfil">
+                <img src="./Assets/pantera-perfil.png" alt="Foto do Paantera"  class="imgPerfil">
+                <img src="./Assets/thor-perfil.png" alt="Foto do Thor"  class="imgPerfil">
+                <img src="./Assets/garfield-perfil.png" alt="Foto do Garfield"  class="imgPerfil">
             </section>
-
+        </section>
+        <section class="formulario">
+            <h2 class="tituloFormulario">Pronto para transformar uma vida?</h2>
+            <form class="formularioDescricao">
+                <fieldset>
+                    <label for="name">Nome:</label>
+                    <input type="text" name="name" id="name" required placeholder="Escreva seu nome">
+                    <label for="telefone">Telefone:</label>
+                    <input type="number" name="telefone" id="telefone" required placeholder="(xx) xxxxx-xxxx">
+                    <label for="email">E-mail:</label>
+                    <input type="email" name="email" id="email"required placeholder="seuemail@exemplo.com">
+                    <h2>Animal escolhido:</h2>
+                    <input type="radio" name="cachorro" id="cachorro">
+                    <label for="cachorro">Cachorro</label>
+                    <input type="radio" name="gato" id="gato">
+                    <label for="gato">Gato</label>
+                    <label for="nomeAnimal">Nome do Animal:</label>
+                    <input type="text" name="nomeAminal" id="nomeAnimal" required placeholder="Escreva o nome do animal que você quer adotar">
+                    <button type="submit">Comece Sua Jornada</button>
+                </fieldset>
+            </form>
         </section>
     </main>
 

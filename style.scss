@@ -65,14 +65,15 @@ header{
             border-radius: 1rem;
         }
 
-        .titulo-foto{
+        .tituloFoto{
             font-family: $font-title;
             font-weight: $font-title-weight;
             color: $fontColor-orange;
             margin: 1rem 0 1rem 0.5rem;
+            font-size: 2.5rem;
         }
 
-        .descricao-foto{
+        .descricaoFoto{
             font-family: $font-description;
             font-weight: $font-description-weight;
             color: $fontColor-black;
@@ -82,13 +83,43 @@ header{
     }
 }
 
-.fotos-perfil{
-    height: 50vh;
+.fotosPerfil{
+    height: 47vh;
     padding: 1rem;
     background-color: $background-blue;
-    display: flex;
-    align-items: center;
-    justify-content: center;
 
     
+        .fotos{
+        display: grid;
+        grid-template-columns: repeat(2, 1fr); // 2 por linha
+        gap: 2rem; // espaçamento entre elas
+        justify-items: center; // centraliza os círculos
+        padding: 2rem;
+        }
+
+        .imgPerfil{
+        width: 7.5rem;
+        height: 7.5rem;
+        border-radius: 50%; // deixa redondo
+        object-fit: cover; // garante que a imagem não distorce
+        }
 }
+
+.formulario{
+    background-color: $background-orange;
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    align-items:center;
+
+    .tituloFormulario{
+            font-family: $font-title;
+            font-weight: $font-title-weight;
+            color: $color-white;
+            text-align: center;
+            font-size: 2.5rem;
+            
+    }
+
+}
+

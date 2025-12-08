@@ -38,24 +38,51 @@ header .btnAdote {
   width: 100%;
   border-radius: 1rem;
 }
-.banner article .titulo-foto {
+.banner article .tituloFoto {
   font-family: "Inter", sans-serif;
   font-weight: 700;
   color: #F97415;
   margin: 1rem 0 1rem 0.5rem;
+  font-size: 2.5rem;
 }
-.banner article .descricao-foto {
+.banner article .descricaoFoto {
   font-family: "Inter", sans-serif;
   font-weight: 400;
   color: #000000;
   font-size: 0.88rem;
 }
 
-.fotos-perfil {
-  height: 50vh;
+.fotosPerfil {
+  height: 47vh;
   padding: 1rem;
   background-color: #2C2E96;
+}
+.fotosPerfil .fotos {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+  justify-items: center;
+  padding: 2rem;
+}
+.fotosPerfil .imgPerfil {
+  width: 7.5rem;
+  height: 7.5rem;
+  border-radius: 50%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+
+.formulario {
+  background-color: #F59F0A;
+  padding: 1rem;
   display: flex;
+  flex-direction: column;
   align-items: center;
-  justify-content: center;
+}
+.formulario .tituloFormulario {
+  font-family: "Inter", sans-serif;
+  font-weight: 700;
+  color: #FFFFFF;
+  text-align: center;
+  font-size: 2.5rem;
 }/*# sourceMappingURL=style.css.map */
